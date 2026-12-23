@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no" />
   <meta name="theme-color" content="#0b142b" />
-  <title>拾光大冒险 · 2004–2026 像素圣诞礼物</title>
+  <title>拾光大冒险 · 龙思怡（莓冷瓜瓜）2004–2026 圣诞礼物</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230e1936'/%3E%3Crect x='14' y='5' width='4' height='4' fill='%23ffe066'/%3E%3Cpolygon points='16,9 6,24 26,24' fill='%23239463'/%3E%3Crect x='14' y='24' width='4' height='4' fill='%23784a2a'/%3E%3C/svg%3E" />
   <style>
 :root {
@@ -534,7 +534,7 @@ html, body {
       <button id="pad-left" class="pad-btn" type="button" aria-label="向左走">◀</button>
       <button id="pad-right" class="pad-btn" type="button" aria-label="向右走">▶</button>
       <button id="pad-jump" class="pad-btn jump-btn" type="button" aria-label="跳跃">▲ 跳</button>
-      <button id="btn-pet-dogs" class="pad-btn dog-btn" type="button" aria-label="摸摸狗狗">🐾 摸摸狗狗</button>
+      <button id="btn-pet-dogs" class="pad-btn dog-btn" type="button" aria-label="摸摸珍珠和嘟嘟">🐾 摸摸珍珠嘟嘟</button>
       <span class="key-hint">键盘 ← → 移动 · 空格二段跳 · 点狗狗可撸狗</span>
     </div>
 
@@ -589,7 +589,7 @@ html, body {
     <div class="modal-sheet tl-sheet">
       <button class="modal-close" type="button" data-close="timelapse" aria-label="关闭">✕</button>
       <div class="pixel-tag">🎞️ TIME MACHINE · 2004 → 2026</div>
-      <h2 id="tl-title" style="margin:4px 0 14px">拖动时光滑块，看你一路长大</h2>
+      <h2 id="tl-title" style="margin:4px 0 14px">拖动时光滑块，看莓冷瓜瓜一路长大</h2>
 
       <div class="tl-frame">
         <img id="tl-img-a" class="tl-img" src="" alt="成长阶段 A" />
@@ -617,11 +617,11 @@ html, body {
       <button class="modal-close" type="button" data-close="album" aria-label="关闭">✕</button>
       <div class="pixel-tag" id="al-badge">ADVENTURE COLLECTION · 完整照片 & 实拍视频珍藏</div>
       <div class="album-header-row">
-        <h2 id="al-title" style="margin:4px 0">成长记忆珍藏合集</h2>
+        <h2 id="al-title" style="margin:4px 0">龙思怡（莓冷瓜瓜）的成长珍藏合集</h2>
         <div id="album-filters" class="album-filters">
           <button type="button" class="filter-pill active" data-filter="all">全部珍藏</button>
           <button type="button" class="filter-pill" data-filter="video">🎬 8 段实拍视频</button>
-          <button type="button" class="filter-pill" data-filter="dog">🐶 毛孩子专属</button>
+          <button type="button" class="filter-pill" data-filter="dog">🐶 珍珠 & 嘟嘟</button>
         </div>
       </div>
 
@@ -675,8 +675,8 @@ function __P(k){ return window.__PHOTOS__[k] || k; }
 // 收录 85 张精选照片 + 8 段实拍视频 + 毕业后灰泰迪先上线 -> 黑白花加入双狗随行 + 先看照片合集再解锁 3D 圣诞树彩蛋
 
 window.PIXEL_GAME_DATA = {
-  title: "拾光大冒险",
-  subtitle: "HER 2004–2026 CHRISTMAS PIXEL QUEST",
+  title: "拾光大冒险 · 龙思怡（莓冷瓜瓜）",
+  subtitle: "LONG SIYI (MEILENGGUAGUA) · 2004–2026 CHRISTMAS QUEST",
   worldWidth: 10200,
   finaleX: 9880,
 
@@ -706,9 +706,9 @@ window.PIXEL_GAME_DATA = {
       skyTop: [108, 154, 226], skyBot: [252, 216, 232], ground: "#659c72", accent: "#ffa2c8"
     },
     {
-      id: 4, startX: 4900, endX: 6200, short: "灰泰迪上线",
-      year: "新伙伴 · 灰泰迪", name: "第五章 · 毕业后的第一位毛孩子", outfit: "cozy_dog",
-      outfitLabel: "软萌居家风（小灰泰迪随行 🐶）",
+      id: 4, startX: 4900, endX: 6200, short: "珍珠上线",
+      year: "新伙伴 · 珍珠", name: "第五章 · 毕业后的第一位毛孩子：珍珠", outfit: "cozy_dog",
+      outfitLabel: "软萌居家风（珍珠随行 🐶）",
       skyTop: [92, 132, 204], skyBot: [244, 208, 186], ground: "#6f966e", accent: "#ffd18c"
     },
     {
@@ -718,9 +718,9 @@ window.PIXEL_GAME_DATA = {
       skyTop: [54, 154, 226], skyBot: [248, 210, 156], ground: "#e8ca94", accent: "#6be8d4"
     },
     {
-      id: 6, startX: 7360, endX: 8680, short: "双狗与旗袍",
-      year: "双倍可爱 · 旗袍", name: "第七章 · 黑白花加入 & 淡蓝旗袍", outfit: "qipao",
-      outfitLabel: "青花淡蓝旗袍（双狗随行 🐶🐶）",
+      id: 6, startX: 7360, endX: 8680, short: "珍珠嘟嘟",
+      year: "双倍可爱 · 旗袍", name: "第七章 · 嘟嘟加入 & 淡蓝旗袍", outfit: "qipao",
+      outfitLabel: "青花淡蓝旗袍（珍珠 & 嘟嘟随行 🐶🐶）",
       skyTop: [76, 86, 156], skyBot: [232, 162, 154], ground: "#638a66", accent: "#9ce0ff"
     },
     {
@@ -903,7 +903,7 @@ window.PIXEL_GAME_DATA = {
         question: "【回忆小考题 #4】在阳光满满的校园走廊和阳台拍白衬衫合照时，画面里最甜的动作是？",
         options: ["一起比耶和牵着手大步往前走", "各自低头刷手机", "比赛谁跑得快"],
         answer: 0,
-        successMsg: "答对啦！牵着手大步往前走，下一个章节会有超级可爱的毛孩子惊喜上线哦！🐶"
+        successMsg: "答对啦！牵着手大步往前走，下一章毕业后第一位毛孩子「珍珠」就要上线啦！🐶"
       },
       photos: [
         { src: __P("photos/n11.jpg"), date: "白衬衫季", caption: "校园阳台上的青春白衬衫合影" },
@@ -913,49 +913,49 @@ window.PIXEL_GAME_DATA = {
       ]
     },
 
-    // ---- Zone 4: 毕业后灰泰迪先上线！(含 4 段超萌灰泰迪实拍视频!) ----
+    // ---- Zone 4: 毕业后灰泰迪「珍珠」先上线！(含 4 段超萌珍珠实拍视频!) ----
     {
-      id: "c13", x: 5220, zone: 4, label: "🎬 灰泰迪初登场",
-      era: "🐶 新伙伴加入 · 小灰泰迪上线",
-      title: "毕业后的第一位毛孩子：被窝打滚与 Wink 萌照",
-      story: "快看你身后——毕业后第一个来到我们身边的小灰泰迪正式上线啦！点右下角「🐾 摸摸狗狗」它还会蹦起来对你喊汪哦！宝箱里还藏着它在被窝里撒娇打滚的实拍视频~",
-      note: "有了这只圆溜溜的小灰卷毛，每天回家都被萌化一百次！",
+      id: "c13", x: 5220, zone: 4, label: "🎬 珍珠初登场",
+      era: "🐶 新伙伴加入 · 灰泰迪「珍珠」上线",
+      title: "毕业后的第一位毛孩子「珍珠」：被窝打滚与 Wink 萌照",
+      story: "快看你身后——毕业后第一个来到我们身边的灰泰迪「珍珠」正式上线啦！点左下角「🐾 摸摸珍珠嘟嘟」它还会蹦起来对你喊汪哦！宝箱里还藏着珍珠在被窝里撒娇打滚的实拍视频~",
+      note: "有了珍珠这只圆溜溜的小灰卷毛，每天回家都被萌化一百次！",
       photos: [
-        { type: "video", src: "v02.mp4", date: "🎬 萌宠视频", caption: "小灰泰迪在白被窝里打滚撒娇" },
-        { src: __P("photos/n15.jpg"), date: "小灰泰迪", caption: "穿小花边衣服乖乖盯着镜头" },
-        { src: __P("photos/n16.jpg"), date: "Wink 萌照", caption: "疯狂吐舌眨眼的小灰泰迪" },
-        { src: __P("photos/n42.jpg"), date: "冬日萌娃", caption: "穿白色毛绒小卫衣软萌发呆" }
+        { type: "video", src: "v02.mp4", date: "🎬 珍珠视频", caption: "珍珠在白被窝里打滚撒娇" },
+        { src: __P("photos/n15.jpg"), date: "小珍珠", caption: "穿小花边衣服乖乖盯着镜头的珍珠" },
+        { src: __P("photos/n16.jpg"), date: "Wink 萌照", caption: "疯狂吐舌眨眼的珍珠" },
+        { src: __P("photos/n42.jpg"), date: "冬日萌娃", caption: "穿白色毛绒小卫衣软萌发呆的珍珠" }
       ]
     },
     {
-      id: "c14", x: 5620, zone: 4, label: "🎬 灰泰迪贴贴日常",
-      era: "治愈陪伴 · 每天都要贴贴亲亲",
-      title: "怀里抱满毛茸茸与两段超甜贴贴视频",
-      story: "起床窝在被子里抱紧小灰泰迪、戴着黑框眼镜凑上去亲亲、出门挂着蓝色小背带——每一张合照和视频里都是藏不住的宠溺和幸福！",
-      note: "小灰泰迪和我，都最喜欢整天粘着你贴贴！",
+      id: "c14", x: 5620, zone: 4, label: "🎬 珍珠贴贴日常",
+      era: "治愈陪伴 · 每天都要和珍珠贴贴亲亲",
+      title: "怀里抱满毛茸茸的珍珠 & 两段超甜贴贴视频",
+      story: "起床窝在被子里抱紧珍珠、戴着黑框眼镜凑上去亲亲、出门给珍珠挂上蓝色小背带——每一张合照和视频里都是莓冷瓜瓜藏不住的宠溺和幸福！",
+      note: "珍珠和我，都最喜欢整天粘着莓冷瓜瓜贴贴！",
       photos: [
-        { type: "video", src: "v03.mp4", date: "🎬 贴贴视频", caption: "抱着小灰泰迪温柔互动" },
-        { type: "video", src: "v04.mp4", date: "🎬 撒娇视频", caption: "紧紧贴着脸颊的超清晰萌宠时刻" },
-        { src: __P("photos/n19.jpg"), date: "怀抱泰迪", caption: "抱着小灰泰迪笑得超温柔" },
-        { src: __P("photos/n36.jpg"), date: "被窝早安", caption: "赖在床上抱着小灰泰迪醒来" },
-        { src: __P("photos/n37.jpg"), date: "亲亲萌宠", caption: "对着小灰泰迪额头嘟嘴亲亲" },
-        { src: __P("photos/n38.jpg"), date: "睡衣贴贴", caption: "穿真丝睡衣和灰泰迪一起卖萌" },
-        { src: __P("photos/n39.jpg"), date: "出门兜风", caption: "戴蓝色小背带的乖巧小泰迪" }
+        { type: "video", src: "v03.mp4", date: "🎬 贴贴视频", caption: "抱着珍珠温柔互动" },
+        { type: "video", src: "v04.mp4", date: "🎬 撒娇视频", caption: "和珍珠紧紧贴着脸颊的超清晰时刻" },
+        { src: __P("photos/n19.jpg"), date: "怀抱珍珠", caption: "抱着珍珠笑得超温柔" },
+        { src: __P("photos/n36.jpg"), date: "被窝早安", caption: "赖在床上抱着珍珠醒来" },
+        { src: __P("photos/n37.jpg"), date: "亲亲珍珠", caption: "对着珍珠额头嘟嘴亲亲" },
+        { src: __P("photos/n38.jpg"), date: "睡衣贴贴", caption: "穿真丝睡衣和珍珠一起卖萌" },
+        { src: __P("photos/n39.jpg"), date: "出门兜风", caption: "戴蓝色小背带的乖巧珍珠" }
       ]
     },
     {
-      id: "c15", x: 6020, zone: 4, label: "🎬 一家三口与冬装",
-      era: "最暖的小家 · 灰泰迪全家福",
-      title: "我们和小灰泰迪的全家福 & 举高高大笑视频",
-      story: "暖黄灯光下我们和小灰泰迪凑在一起的自拍、给小灰泰迪穿上紫色小羽绒服、睡衣里探出毛茸茸小脑袋，还有举着它开心大笑的实拍视频！",
-      note: "有你、有毛孩子，这就是我心里最幸福的小家模样。",
+      id: "c15", x: 6020, zone: 4, label: "🎬 一家三口与珍珠冬装",
+      era: "最暖的小家 · 我们和珍珠的全家福",
+      title: "我们和珍珠的全家福 & 抱着珍珠大笑视频",
+      story: "暖黄灯光下我们和珍珠凑在一起的自拍、给珍珠穿上紫色小羽绒服、睡衣里探出珍珠毛茸茸的小脑袋，还有抱着珍珠开心大笑的实拍视频！",
+      note: "有龙思怡、有珍珠，这就是我心里最幸福的小家模样。",
       photos: [
-        { type: "video", src: "v05.mp4", date: "🎬 开心视频", caption: "抱着小灰泰迪笑得超甜" },
-        { src: __P("photos/n22.jpg"), date: "温馨全家福", caption: "我们和小灰泰迪的超暖合影" },
-        { src: __P("photos/n40.jpg"), date: "眼镜亲亲", caption: "戴黑框眼镜亲吻小灰泰迪" },
-        { src: __P("photos/n41.jpg"), date: "紫色冬装", caption: "穿紫色小羽绒服的时尚泰迪" },
-        { src: __P("photos/n54.jpg"), date: "睡衣探头", caption: "从睡衣怀抱里探出小脑袋吐舌" },
-        { src: __P("photos/n49.jpg"), date: "沙发小王子", caption: "抱着小玩具在沙发乖乖等你" }
+        { type: "video", src: "v05.mp4", date: "🎬 开心视频", caption: "抱着珍珠笑得超甜" },
+        { src: __P("photos/n22.jpg"), date: "温馨全家福", caption: "我们和珍珠的超暖合影" },
+        { src: __P("photos/n40.jpg"), date: "眼镜亲亲", caption: "戴黑框眼镜亲吻珍珠" },
+        { src: __P("photos/n41.jpg"), date: "紫色冬装", caption: "穿紫色小羽绒服的时尚珍珠" },
+        { src: __P("photos/n54.jpg"), date: "睡衣探头", caption: "珍珠从睡衣怀抱里探出小脑袋吐舌" },
+        { src: __P("photos/n49.jpg"), date: "沙发小王子", caption: "抱着小玩具在沙发乖乖等麻麻的珍珠" }
       ]
     },
 
@@ -991,42 +991,42 @@ window.PIXEL_GAME_DATA = {
       ]
     },
 
-    // ---- Zone 6: 双狗与旗袍日常 (黑白花小狗加入！含视频 v07 & v08!) ----
+    // ---- Zone 6: 珍珠 & 嘟嘟双狗齐聚 + 淡蓝旗袍日常 (含视频 v07 & v08!) ----
     {
-      id: "c18", x: 7660, zone: 6, label: "黑白花加入队伍！",
-      era: "🐶🐶 双倍萌宠 · 两只小狗全员集合",
-      title: "穿绿毛衣的黑白花小可爱也来啦！双狗排排睡",
-      story: "看身后——穿小绿毛衣的黑白花小宝贝也冲出来加入队伍啦！两只穿着小毛衣一起啃藤球、四脚朝天在床上呼呼大睡、出门兜风开心吐舌，可爱直接翻倍！",
-      note: "一灰一白两只小可爱整整齐齐围着你转，太治愈啦！",
+      id: "c18", x: 7660, zone: 6, label: "嘟嘟加入队伍！",
+      era: "🐶🐶 双倍萌宠 · 珍珠 & 嘟嘟全员集合",
+      title: "白色小可爱「嘟嘟」也来啦！珍珠和嘟嘟排排睡",
+      story: "看身后——穿小绿毛衣的白毛小可爱「嘟嘟」也冲出来加入队伍啦！珍珠和嘟嘟穿着小毛衣一起啃藤球、四脚朝天在床上呼呼大睡、出门兜风开心吐舌，可爱直接翻倍！",
+      note: "珍珠和嘟嘟整整齐齐围着莓冷瓜瓜转，太治愈啦！",
       quiz: {
-        question: "【回忆小考题 #5】现在跟在你身后排排跑的两位毛孩子，它们先后加入的顺序是？",
-        options: ["小灰泰迪先出现，黑白花随后加入！", "两只在同一天一起出现", "黑白花先出现，小灰泰迪后来加入"],
+        question: "【回忆小考题 #5】现在跟在莓冷瓜瓜身后排排跑的两位毛孩子，它们先后加入的顺序是？",
+        options: ["灰泰迪「珍珠」先出现，小白狗「嘟嘟」随后加入！", "珍珠和嘟嘟在同一天一起出现", "「嘟嘟」先出现，「珍珠」后来加入"],
         answer: 0,
-        successMsg: "答对啦！先有小灰泰迪，再迎来黑白花小宝贝，双倍快乐！🐶🐶"
+        successMsg: "答对啦！先有灰泰迪珍珠，再迎来小白狗嘟嘟，双倍快乐！🐶🐶"
       },
       photos: [
-        { src: __P("photos/n18.jpg"), date: "穿毛衣玩球", caption: "两只穿着小毛衣啃藤球的萌娃" },
-        { src: __P("photos/n20.jpg"), date: "贴贴合照", caption: "抱着黑白花小可爱贴脸自拍" },
-        { src: __P("photos/n21.jpg"), date: "兜风微笑", caption: "坐车出门开心吐舌的黑白花" },
-        { src: __P("photos/n17.jpg"), date: "黑白花萌照", caption: "黑棕双垂耳乖巧趴在软垫上" },
-        { src: __P("photos/n46.jpg"), date: "开心打哈欠", caption: "在客厅地板伸懒腰的黑白花" },
-        { src: __P("photos/n47.jpg"), date: "穿格纹小睡", caption: "两只挤在被窝里一起打盹" },
-        { src: __P("photos/n48.jpg"), date: "四脚朝天睡", caption: "毫无防备翻肚皮熟睡的两小只" },
-        { src: __P("photos/n50.jpg"), date: "软萌一团", caption: "蜷成毛茸茸一小团的黑白花" }
+        { src: __P("photos/n18.jpg"), date: "穿毛衣玩球", caption: "珍珠和嘟嘟穿着小毛衣一起啃藤球" },
+        { src: __P("photos/n20.jpg"), date: "贴贴嘟嘟", caption: "抱着嘟嘟贴脸自拍" },
+        { src: __P("photos/n21.jpg"), date: "兜风微笑", caption: "坐车出门开心吐舌的嘟嘟" },
+        { src: __P("photos/n17.jpg"), date: "乖巧嘟嘟", caption: "黑棕双垂耳乖巧趴在软垫上的嘟嘟" },
+        { src: __P("photos/n46.jpg"), date: "开心打哈欠", caption: "在客厅地板伸懒腰的嘟嘟" },
+        { src: __P("photos/n47.jpg"), date: "穿格纹小睡", caption: "珍珠和嘟嘟挤在被窝里一起打盹" },
+        { src: __P("photos/n48.jpg"), date: "四脚朝天睡", caption: "毫无防备翻肚皮熟睡的珍珠和嘟嘟" },
+        { src: __P("photos/n50.jpg"), date: "软萌一团", caption: "蜷成毛茸茸一小团的嘟嘟" }
       ]
     },
     {
       id: "c19", x: 8060, zone: 6, label: "🎬 旗袍与仙女回眸",
       era: "心动惊艳 · 青花旗袍与动态视频",
-      title: "林间淡蓝旗袍、江景甜笑与仙女回眸视频",
-      story: "换上一袭清雅的淡蓝提花旗袍抱着小灰泰迪坐在林荫长椅上，美得像画里走出来一样；落地窗前的侧颜甜笑，还有一段超美的精致妆容回眸动态视频！",
+      title: "林间淡蓝旗袍抱珍珠、江景甜笑与仙女回眸视频",
+      story: "换上一袭清雅的淡蓝提花旗袍抱着珍珠坐在林荫长椅上，美得像画里走出来一样；落地窗前的侧颜甜笑，还有一段超美的精致妆容回眸动态视频！",
       note: "温婉的时候像江南画卷，每一帧都让我疯狂心动。",
       photos: [
         { type: "video", src: "v07.mp4", date: "🎬 仙女视频", caption: "精致妆容对着镜头温柔甜笑" },
-        { src: __P("photos/n23.jpg"), date: "青花旗袍", caption: "林荫长椅上穿淡蓝旗袍抱泰迪" },
+        { src: __P("photos/n23.jpg"), date: "青花旗袍", caption: "林荫长椅上穿淡蓝旗袍抱珍珠" },
         { src: __P("photos/n24.jpg"), date: "林间光影", caption: "阳光穿透树林的温婉旗袍瞬间" },
         { src: __P("photos/n25.jpg"), date: "江景甜笑", caption: "落地窗前托腮微笑的惊艳瞬间" },
-        { src: __P("photos/n53.jpg"), date: "午后托腮", caption: "带着小灰泰迪喝咖啡发呆" }
+        { src: __P("photos/n53.jpg"), date: "午后托腮", caption: "带着珍珠喝咖啡发呆" }
       ]
     },
     {
@@ -1069,7 +1069,7 @@ window.PIXEL_GAME_DATA = {
       id: "c22", x: 9540, zone: 7, label: "冬夜花灯终点站",
       era: "2026 冬夜 · 暖棕大围巾",
       title: "满城花灯璀璨，圣诞树下有人在等你",
-      story: "裹紧暖暖的棕色大围巾和牛角扣大衣，走过满街金红宫灯——再往前几步，就是 2026 圣诞树终点站，我和两只毛孩子正捧着圣诞礼物等你呢！",
+      story: "裹紧暖暖的棕色大围巾和牛角扣大衣，走过满街金红宫灯——再往前几步，就是 2026 圣诞树终点站，我和珍珠、嘟嘟正捧着圣诞礼物等莓冷瓜瓜呢！",
       note: "圣诞夜风有点凉，围巾要系紧，手要交给我来牵。",
       photos: [
         { src: __P("photos/p03.jpg"), date: "冬夜灯会", caption: "穿牛角扣大衣逛华美花灯" },
@@ -1091,25 +1091,25 @@ window.PIXEL_GAME_DATA = {
     { year: "2020", age: "旅途 · 状元坊",   src: __P("photos/p04.jpg"), caption: "朱红牌楼下戴草帽灿烂比耶" },
     { year: "毕业", age: "校园 · 遇见你",   src: __P("photos/n09.jpg"), caption: "一起穿上学士服定格青春" },
     { year: "约定", age: "心动 · 白衬衫",   src: __P("photos/n11.jpg"), caption: "校园阳台上的白衬衫合照" },
-    { year: "萌宠", age: "陪伴 · 小灰泰迪", src: __P("photos/n19.jpg"), caption: "毕业后第一位毛孩子加入我们的生活" },
-    { year: "海风", age: "盛夏 · 落日海滩", src: __P("photos/n07.jpg"), caption: "暮色海风里回头微笑的你" },
-    { year: "惊艳", age: "温婉 · 淡蓝旗袍", src: __P("photos/n23.jpg"), caption: "林荫长椅上穿旗袍抱小灰泰迪" },
-    { year: "双倍", age: "萌宠 · 双狗齐聚", src: __P("photos/n18.jpg"), caption: "小灰泰迪和黑白花穿毛衣玩藤球" },
+    { year: "萌宠", age: "陪伴 · 灰泰迪珍珠", src: __P("photos/n19.jpg"), caption: "毕业后第一位毛孩子「珍珠」加入我们的生活" },
+    { year: "海风", age: "盛夏 · 落日海滩", src: __P("photos/n07.jpg"), caption: "暮色海风里回头微笑的龙思怡" },
+    { year: "惊艳", age: "温婉 · 淡蓝旗袍", src: __P("photos/n23.jpg"), caption: "林荫长椅上穿旗袍抱珍珠" },
+    { year: "双倍", age: "萌宠 · 珍珠&嘟嘟", src: __P("photos/n18.jpg"), caption: "珍珠和嘟嘟穿小毛衣一起玩藤球" },
     { year: "浪漫", age: "纪念 · 生日派对", src: __P("photos/n33.jpg"), caption: "满屋气球蛋糕与拍立得里的我们" },
-    { year: "2026", age: "今夜 · 圣诞快乐", src: __P("photos/n22.jpg"), caption: "我们和毛孩子一起走进 2026 圣诞夜" }
+    { year: "2026", age: "今夜 · 圣诞快乐", src: __P("photos/n22.jpg"), caption: "我们和珍珠、嘟嘟一起走进 2026 圣诞夜" }
   ],
 
   christmasLetter: {
-    badge: "QUEST COMPLETE · MERRY CHRISTMAS 2026.12.25",
-    title: "恭喜通关！欢迎来到 2026 圣诞树下",
+    badge: "QUEST COMPLETE · FOR LONG SIYI · MERRY CHRISTMAS 2026.12.25",
+    title: "亲爱的龙思怡（莓冷瓜瓜），欢迎来到 2026 圣诞树下",
     heroPhoto: __P("photos/n33.jpg"),
-    heroCaption: "从你的 2004，一路走到「我们的 2026」✦",
+    heroCaption: "从莓冷瓜瓜的 2004，一路走到「我们的 2026」✦",
     paragraphs: [
-      "刚才这段 8 个章节的像素大冒险，藏着你真实走过的二十二年——从 2004 年黄花盛开的胶片公园、山间小石猴，到白校服、宿舍蛋糕、德阳的间歇性晴天、状元坊的晴空；再到后来，故事里终于有了我们一起穿学士服毕业、在白衬衫走廊牵手、迎来黏人的小灰泰迪、一起吹海岛晚风、又迎来穿绿毛衣的黑白花小宝贝、一起抱着两只毛孩子拍全家福、在生日气球蛋糕旁笑成一团。",
-      "遗憾前面几关没能早点上线陪你一起闯，但幸好从校园那一关开始，后面的每一关我都在你身边。未来还有「2027 关卡」「2028 关卡」……不管晴天雨天，我和两只毛孩子都会一直陪你收集满天星星。",
+      "亲爱的龙思怡（莓冷瓜瓜）：刚才这段 8 个章节的像素大冒险，藏着你真实走过的二十二年——从 2004 年黄花盛开的胶片公园、山间小石猴，到白校服、宿舍蛋糕、德阳的间歇性晴天、状元坊的晴空；再到后来，故事里终于有了我们一起穿学士服毕业、在白衬衫走廊牵手、迎来黏人的小灰泰迪「珍珠」、一起吹海岛晚风、又迎来穿绿毛衣的小可爱「嘟嘟」、一起抱着珍珠和嘟嘟拍全家福、在生日气球蛋糕旁笑成一团。",
+      "遗憾前面几关没能早点上线陪你一起闯，但幸好从校园那一关开始，后面的每一关我都在你身边。未来还有「2027 关卡」「2028 关卡」……不管晴天雨天，我和珍珠、嘟嘟都会一直陪莓冷瓜瓜收集满天星星。",
       "先点下方按钮打开我们完整的「照片 & 视频珍藏合集」重温一遍吧——翻完合集，还会为你解锁一份隐藏的终极 3D 圣诞惊喜哦！"
     ],
-    signoff: "Forever Player 2 · 永远站在你身边的我 ✦"
+    signoff: "Forever Player 2 · 永远站在龙思怡身边的我 ✦"
   }
 };
 
@@ -1264,29 +1264,29 @@ window.createPixelAdventure = function createPixelAdventure(canvas, data, callba
     }
   }
 
-  // 专属互动：「🐾 摸摸狗狗」！让当前已上线的毛孩子欢快跳起喊「汪! ♡」并冒爱心！
+  // 专属互动：「🐾 摸摸珍珠嘟嘟」！让当前已上线的毛孩子欢快跳起喊「汪! ♡」并冒爱心！
   function petDogs() {
     if (player.zoneId < 4) {
-      showToast("🐶 提示：先走过第 4 章「毕业相遇」，小灰泰迪就会冲出来陪你啦！（或点底部直接传送）", 3.2);
+      showToast("🐶 提示：先走过第 4 章「毕业相遇」，珍珠就会冲出来陪你啦！（或点底部直接传送）", 3.2);
       return;
     }
     sfxBark();
-    dog1.barkTimer = 1.6;
+    dog1.barkTimer = 1.8;
     dog1.jumpTimer = 0.45;
     spawnBurst(dog1.x, GROUND_Y - 24, ["#ff728c", "#ffe17d", "#ffffff"], 14, 150);
     if (player.zoneId >= 6) {
-      dog2.barkTimer = 1.6;
+      dog2.barkTimer = 1.8;
       dog2.jumpTimer = 0.45;
       spawnBurst(dog2.x, GROUND_Y - 24, ["#ff728c", "#8be4ff", "#ffe17d"], 14, 150);
-      showToast("🐶🐶 小灰泰迪 & 黑白花：「汪汪！最爱麻麻啦 ♡」", 2.2);
+      showToast("🐶🐶 珍珠 & 嘟嘟：「汪汪！最爱麻麻龙思怡（莓冷瓜瓜）啦 ♡」", 2.6);
     } else {
-      showToast("🐶 小灰泰迪：「汪！快带我去看海和接黑白花弟弟呀 ♡」", 2.2);
+      showToast("🐶 珍珠：「汪！瓜瓜快带我去看海和接嘟嘟呀 ♡」", 2.6);
     }
   }
 
   function setAutoWalk(val) {
     autoWalk = val;
-    if (autoWalk) showToast("▶ 已开启自动散步模式，解放双手欣赏她的 8 章成长故事~");
+    if (autoWalk) showToast("▶ 已开启自动散步模式，解放双手欣赏龙思怡的 8 章成长故事~");
   }
 
   function teleportToZone(zoneIdx) {
@@ -1301,12 +1301,12 @@ window.createPixelAdventure = function createPixelAdventure(canvas, data, callba
     if (callbacks.onZoneChange) callbacks.onZoneChange(z);
     if (zoneIdx === 4) {
       sfxBark();
-      dog1.barkTimer = 2.0;
-      showToast("🐶 新伙伴加入！毕业后的第一位毛孩子「小灰泰迪」上线啦！", 3.4);
+      dog1.barkTimer = 2.2;
+      showToast("🐶 新伙伴加入！毕业后的第一位毛孩子「珍珠」上线啦！", 3.4);
     } else if (zoneIdx === 6) {
       sfxBark();
-      dog1.barkTimer = 2.0; dog2.barkTimer = 2.0;
-      showToast("🐶🐶 双倍可爱！黑白花小宝贝也加入队伍啦！", 3.4);
+      dog1.barkTimer = 2.2; dog2.barkTimer = 2.2;
+      showToast("🐶🐶 双倍可爱！「嘟嘟」也加入队伍啦，珍珠 & 嘟嘟一起陪跑！", 3.4);
     } else {
       showToast(`✦ 来到 ${z.name}`);
     }
@@ -1370,14 +1370,23 @@ window.createPixelAdventure = function createPixelAdventure(canvas, data, callba
     }
     ctx.restore();
 
-    // 开心叫「汪! ♡」气泡
+    // 狗狗专属名字小牌 + 开心叫「汪! ♡」气泡
+    const petName = breed === "poodle" ? "珍珠" : "嘟嘟";
     if (dogObj.barkTimer > 0) {
-      const by = -44 - hop;
-      px(-18, by, 40, 16, "rgba(255, 250, 238, 0.94)");
+      const by = -46 - hop;
+      px(-28, by, 60, 17, "rgba(255, 250, 238, 0.96)");
       ctx.fillStyle = "#d93650";
       ctx.font = "bold 11px sans-serif";
       ctx.textAlign = "center";
-      ctx.fillText("汪! ♡", 2, by + 12);
+      ctx.fillText(`${petName}: 汪! ♡`, 2, by + 12);
+      ctx.textAlign = "left";
+    } else {
+      const ny = -38 - hop;
+      px(-15, ny, 32, 13, "rgba(12, 20, 42, 0.72)");
+      ctx.fillStyle = breed === "poodle" ? "#ffe49e" : "#b8f2ff";
+      ctx.font = "bold 10px sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText(petName, 1, ny + 10);
       ctx.textAlign = "left";
     }
     ctx.restore();
@@ -1487,6 +1496,12 @@ window.createPixelAdventure = function createPixelAdventure(canvas, data, callba
     const hy = -78 + Math.sin(time * 5) * 4;
     px(-6, hy, 5, 5, "#ff5c77"); px(1, hy, 5, 5, "#ff5c77");
     px(-5, hy + 4, 10, 4, "#ff5c77"); px(-2, hy + 8, 4, 3, "#ff5c77");
+    px(-54, hy - 22, 108, 17, "rgba(255, 248, 232, 0.94)");
+    ctx.fillStyle = "#c92a42";
+    ctx.font = "bold 10.5px sans-serif";
+    ctx.textAlign = "center";
+    ctx.fillText("Merry Christmas 瓜瓜!", 0, hy - 10);
+    ctx.textAlign = "left";
     ctx.restore();
   }
 
@@ -1719,13 +1734,13 @@ window.createPixelAdventure = function createPixelAdventure(canvas, data, callba
           dog1.barkTimer = 2.4;
           dog1.jumpTimer = 0.45;
           sfxBark();
-          showToast("🐶 新伙伴加入！毕业后的第一位毛孩子「小灰泰迪」上线啦！", 3.8);
+          showToast("🐶 新伙伴加入！毕业后的第一位毛孩子「珍珠」上线啦！", 3.8);
         } else if (z.id === 6 && prevZ < 6) {
           dog2.x = player.x - 90;
           dog2.barkTimer = 2.4;
           dog2.jumpTimer = 0.45;
           sfxBark();
-          showToast("🐶🐶 双倍可爱！穿绿毛衣的黑白花小宝贝也加入队伍啦！", 3.8);
+          showToast("🐶🐶 双倍可爱！穿绿毛衣的小白狗「嘟嘟」也加入队伍啦！", 3.8);
         } else {
           showToast(`✨ 进入 ${z.name} · 自动换装「${z.outfitLabel}」`);
         }
@@ -1938,7 +1953,7 @@ window.createPixelAdventure = function createPixelAdventure(canvas, data, callba
 
   resize();
   window.addEventListener("resize", resize);
-  showToast("🎄 欢迎进入 8 章节典藏版《拾光大冒险》！按 → 或点「自动散步」开启旅程", 4.5);
+  showToast("🎄 欢迎龙思怡（莓冷瓜瓜）进入《拾光大冒险》！按 → 或点「自动散步」开启旅程", 4.8);
   step();
 
   return {
@@ -2256,7 +2271,7 @@ window.createPixelAdventure = function createPixelAdventure(canvas, data, callba
       const isDog =
         chest.zone === 4 ||
         chest.id === "c18" ||
-        /泰迪|黑白花|毛孩子|小狗|宠物|两只/.test(`${item.caption} ${item.date}`);
+        /珍珠|嘟嘟|泰迪|黑白花|毛孩子|小狗|宠物|两只/.test(`${item.caption} ${item.date}`);
 
       const t = document.createElement("button");
       t.type = "button";
